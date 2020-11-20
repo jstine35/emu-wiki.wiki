@@ -57,6 +57,8 @@ The lookup table functions:
 00061C:00000000 nop
 ```
 
+## Invoking a BIOS Function
+
 Thus the code flow for invoking a PS1 BIOS function call typically looks like this:
 
 ```
@@ -109,4 +111,3 @@ Below are a few trampolines, each one corresponds to some exposed BIOS API funct
 081DC8:0000000C syscall 0x0
 081DCC:03E00008 jr           $ra
 ```
-
